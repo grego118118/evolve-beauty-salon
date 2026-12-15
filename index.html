@@ -54,8 +54,8 @@
       return (value || '').replace(/\s+/g, ' ').trim();
     }
   </script>
-  <link rel="icon" type="image/png" href="assets/logo.png" />
-  <link rel="apple-touch-icon" href="assets/logo.png" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
   <title>Evolve Beauty Lounge | Organic Hair Salon in Hadley, MA</title>
   <meta name="description" content="Evolve Beauty Lounge is a luxury organic hair salon in Hadley, MA offering cuts, balayage & color, extensions, infrared sauna, and red light therapy. Clean beauty in a serene sanctuary. Call (413) 387-0110." />
   <link rel="canonical" href="https://evolvebeautylounge.co/" />
@@ -70,12 +70,12 @@
   <meta property="og:title" content="Evolve Beauty Lounge | Organic Hair Salon in Hadley, MA" />
   <meta property="og:description" content="Luxury organic hair salon in Hadley, MA — cuts, color, extensions, infrared sauna & red light therapy." />
   <meta property="og:url" content="https://evolvebeautylounge.co/" />
-  <meta property="og:image" content="https://evolvebeautylounge.co/assets/IMG_4057.jpeg" />
+  <meta property="og:image" content="https://evolvebeautylounge.co/assets/IMG_4057.webp" />
   <meta property="og:site_name" content="Evolve Beauty Lounge" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Evolve Beauty Lounge | Organic Hair Salon in Hadley, MA" />
   <meta name="twitter:description" content="Luxury organic hair salon in Hadley, MA — cuts, color, extensions, infrared sauna & red light therapy." />
-  <meta name="twitter:image" content="https://evolvebeautylounge.co/assets/IMG_4057.jpeg" />
+  <meta name="twitter:image" content="https://evolvebeautylounge.co/assets/IMG_4057.webp" />
 
   <!-- LocalBusiness structured data (helps Google show you in local results) -->
   <script type="application/ld+json">
@@ -83,7 +83,7 @@
     "@context": "https://schema.org",
     "@type": "HairSalon",
     "name": "Evolve Beauty Lounge",
-    "image": "https://evolvebeautylounge.co/assets/IMG_4057.jpeg",
+    "image": "https://evolvebeautylounge.co/assets/IMG_4057.webp",
     "url": "https://evolvebeautylounge.co/",
     "telephone": "+1-413-387-0110",
     "email": "hello@evolvebeautylounge.info",
@@ -113,243 +113,64 @@
     ]
   }
   </script>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          colors: {
-            navy:    '#346987',
-            navymd:  '#2a546e',
-            navylt:  '#61a9c7',
-            gold:    '#f1c279',
-            goldlt:  '#f8dfa0',
-            golddk:  '#aa7e3b',
-            cream:   '#f5f7f8',
-            offwhite:'#e8edf0',
-          },
-          fontFamily: {
-            sans:  ['Cormorant Garamond', 'Georgia', 'serif'],
-            serif: ['Cormorant Garamond', 'Georgia', 'serif'],
-            body:  ['Montserrat', 'sans-serif'],
-          },
-        }
-      }
-    }
-  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet" />
-  <style>
-    html { scroll-behavior: smooth; }
-
-    body { font-family: 'Montserrat', sans-serif; }
-
-    h1, h2, h3 { font-family: 'Cormorant Garamond', Georgia, serif; }
-
-    .gold-line {
-      display: block;
-      width: 48px;
-      height: 1px;
-      background: #f1c279;
-      margin: 0 auto 1.25rem;
-    }
-
-    .hero-bg {
-      background: linear-gradient(160deg, #346987 0%, #2a546e 60%, #1e3f54 100%);
-    }
-
-    .gold-gradient {
-      background: linear-gradient(135deg, #f1c279 0%, #f8dfa0 50%, #aa7e3b 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      background-clip: text;
-    }
-
-    .service-card {
-      background: linear-gradient(145deg, #ffffff 0%, #f5f7f8 100%);
-      border: 1px solid #d3d9d9;
-      transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-    }
-    .service-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 12px 40px rgba(97,169,199,0.15);
-      border-color: #f1c279;
-    }
-
-    .fade-in {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.8s ease, transform 0.8s ease;
-    }
-    .fade-in.visible { opacity: 1; transform: translateY(0); }
-
-    .nav-link {
-      position: relative;
-      color: #f8dfa0;
-      font-size: 0.75rem;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-    .nav-link::after {
-      content: '';
-      position: absolute;
-      bottom: -2px;
-      left: 0;
-      width: 0;
-      height: 1px;
-      background: #f1c279;
-      transition: width 0.3s ease;
-    }
-    .nav-link:hover { color: #f1c279; }
-    .nav-link:hover::after { width: 100%; }
-
-    .divider {
-      width: 60px;
-      height: 1px;
-      background: linear-gradient(90deg, transparent, #f1c279, transparent);
-      margin: 0 auto;
-    }
-
-    /* PAGE LOADER */
-    #loader {
-      position: fixed; inset: 0; z-index: 9999;
-      background: #346987;
-      display: flex; align-items: center; justify-content: center;
-      transition: opacity 0.6s ease, visibility 0.6s ease;
-    }
-    #loader.hide { opacity: 0; visibility: hidden; }
-    #loader img { width: 180px; animation: loaderPulse 1.5s ease-in-out infinite; }
-    @keyframes loaderPulse { 0%,100%{opacity:.6;transform:scale(1)} 50%{opacity:1;transform:scale(1.04)} }
-
-    /* STAGGERED FADE */
-    .fade-in { opacity:0; transform:translateY(28px); transition:opacity .8s ease, transform .8s ease; }
-    .fade-in.visible { opacity:1; transform:translateY(0); }
-    .fade-in:nth-child(2) { transition-delay:.1s; }
-    .fade-in:nth-child(3) { transition-delay:.2s; }
-    .fade-in:nth-child(4) { transition-delay:.3s; }
-
-    /* LIGHTBOX */
-    #lightbox {
-      display:none; position:fixed; inset:0; z-index:9000;
-      background:rgba(0,0,0,.92); align-items:center; justify-content:center;
-    }
-    #lightbox.open { display:flex; }
-    #lightbox img { max-width:90vw; max-height:90vh; object-fit:contain; }
-    #lightbox-close {
-      position:absolute; top:1.5rem; right:1.5rem;
-      color:#f1c279; font-size:2rem; cursor:pointer; line-height:1;
-    }
-
-    /* FLOATING BOOK BUTTON */
-    #float-book {
-      position:fixed; bottom:1.25rem; left:50%; transform:translateX(-50%);
-      z-index:500; display:none;
-      background:#f1c279; color:#346987;
-      font-family:'Montserrat',sans-serif; font-size:.65rem; font-weight:600;
-      letter-spacing:.2em; text-transform:uppercase;
-      padding:.85rem 2.5rem;
-      box-shadow:0 8px 32px rgba(52,105,135,.35);
-      white-space:nowrap;
-      transition: background .2s;
-    }
-    #float-book:hover { background:#f8dfa0; }
-    @media(max-width:768px){ #float-book { display:block; } }
-
-    /* TESTIMONIAL STARS */
-    .stars { color:#f1c279; letter-spacing:.1em; }
-
-    /* PRICING CARD */
-    .price-card {
-      border:1px solid #d3d9d9; background:#fff;
-      transition:transform .3s, box-shadow .3s, border-color .3s;
-    }
-    .price-card:hover {
-      transform:translateY(-4px);
-      box-shadow:0 12px 40px rgba(97,169,199,.12);
-      border-color:#f1c279;
-    }
-
-    /* MARQUEE */
-    .marquee-wrap { overflow:hidden; }
-    .marquee-track {
-      display:flex; width:max-content;
-      animation: marquee 20s linear infinite;
-    }
-    @keyframes marquee { from{transform:translateX(0)} to{transform:translateX(-50%)} }
-
-    /* GALLERY HOVER */
-    .gallery-img { cursor:pointer; overflow:hidden; }
-    .gallery-img img { transition:transform .5s ease; }
-    .gallery-img:hover img { transform:scale(1.06); }
-  </style>
+  <link rel="stylesheet" href="assets/tailwind.css" />
+  <link rel="stylesheet" href="assets/site.css" />
 </head>
-<body class="bg-cream text-navy antialiased">
+<body class="bg-cream text-ink antialiased">
 
   <!-- PAGE LOADER -->
   <div id="loader">
-    <img src="assets/logo.png" alt="Evolve Beauty Lounge" />
+    <span class="logo-badge logo-loader"><img src="assets/logo-mark.webp" alt="Evolve Beauty Lounge" width="640" height="396" /></span>
   </div>
 
   <!-- LIGHTBOX -->
   <div id="lightbox">
-    <span id="lightbox-close">&times;</span>
+    <span id="lightbox-close" aria-label="Close">&times;</span>
     <img id="lightbox-img" src="" alt="" />
   </div>
 
-  <!-- FLOATING BOOK BUTTON (mobile only) -->
-  <a href="#book" id="float-book">✦ Book Now</a>
+  <!-- FLOATING BOOK BUTTON (mobile, after the hero) -->
+  <a href="#book" id="float-book">Book Now</a>
 
   <!-- NAV -->
-  <nav class="fixed top-0 left-0 right-0 z-50 bg-navy/95 backdrop-blur-sm border-b border-gold/20">
-    <div class="max-w-6xl mx-auto px-6 h-18 py-4 flex items-center justify-between">
-      <!-- Logo -->
-      <a href="#">
-        <img src="assets/logo.png" alt="Evolve Beauty Lounge" class="h-10 w-auto object-contain" />
+  <nav class="site-nav">
+    <div class="max-w-6xl mx-auto px-6 h-full flex items-center justify-between gap-4">
+      <a href="#hero" class="logo-badge" aria-label="Evolve Beauty Lounge, home">
+        <img src="assets/logo-mark.webp" alt="Evolve Beauty Lounge" width="640" height="396" />
       </a>
-      <!-- Desktop links -->
-      <div class="hidden md:flex items-center gap-10">
-        <a href="tel:+14133870110" class="nav-link">📞 (413) 387-0110</a>
+      <div class="hidden md:flex items-center gap-8">
+        <a href="tel:+14133870110" class="nav-link">(413) 387-0110</a>
         <a href="#services" class="nav-link">Services</a>
-        <a href="#about"    class="nav-link">About</a>
-        <a href="#gallery"  class="nav-link">Gallery</a>
-        <a href="#book"
-           class="text-navy bg-gold text-xs font-semibold tracking-widest uppercase px-6 py-2.5 hover:bg-goldlt transition-colors">
-          Book Now
-        </a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#book" class="btn">Book Now</a>
       </div>
-      <!-- Mobile: hamburger + book -->
-      <div class="md:hidden flex items-center gap-3">
-        <a href="#book" class="text-navy bg-gold text-xs font-semibold tracking-widest uppercase px-4 py-2">Book</a>
-        <button id="menu-btn" class="text-goldlt p-1" aria-label="Menu">
-          <svg id="icon-open"  class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
+      <div class="md:hidden flex items-center">
+        <button id="menu-btn" class="text-goldon p-2 min-w-[44px] min-h-[44px] flex items-center justify-center" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
           <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
         </button>
       </div>
     </div>
 
-    <!-- Mobile dropdown menu -->
-    <div id="mobile-menu" class="hidden md:hidden bg-navy border-t border-gold/20">
-      <div class="flex flex-col px-6 py-4 gap-4">
-        <a href="#services" class="mobile-link text-goldlt/80 text-xs font-body font-medium tracking-[0.25em] uppercase py-2 border-b border-gold/10 hover:text-gold transition-colors">Services</a>
-        <a href="#about"    class="mobile-link text-goldlt/80 text-xs font-body font-medium tracking-[0.25em] uppercase py-2 border-b border-gold/10 hover:text-gold transition-colors">About</a>
-        <a href="#gallery"  class="mobile-link text-goldlt/80 text-xs font-body font-medium tracking-[0.25em] uppercase py-2 border-b border-gold/10 hover:text-gold transition-colors">Gallery</a>
-        <a href="#book"     class="mobile-link text-goldlt/80 text-xs font-body font-medium tracking-[0.25em] uppercase py-2 border-b border-gold/10 hover:text-gold transition-colors">Book Now</a>
-        <a href="tel:+14133870110" class="text-gold text-xs font-body font-medium tracking-[0.25em] uppercase py-2 hover:text-goldlt transition-colors">📞 (413) 387-0110</a>
+    <div id="mobile-menu" class="hidden md:hidden bg-navy border-t border-gold/30">
+      <div class="flex flex-col px-6 py-2">
+        <a href="#services" class="mobile-link">Services</a>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#gallery" class="mobile-link">Gallery</a>
+        <a href="#book" class="mobile-link">Book Now</a>
+        <a href="tel:+14133870110" class="mobile-link">(413) 387-0110</a>
       </div>
     </div>
   </nav>
 
-  <!-- ACCEPTING BANNER -->
-  <div class="bg-golddk text-cream text-center py-2 font-body text-xs font-semibold tracking-[0.3em] uppercase pt-20">
-    ✦ Now Accepting New Clients — Book Your First Visit Today ✦
-  </div>
+  <div class="announce">✦ Now Accepting New Clients — Book Your First Visit Today ✦</div>
 
-  <!-- MARQUEE STATS STRIP -->
-  <div class="bg-cream border-b border-gold/20 py-3 marquee-wrap">
-    <div class="marquee-track text-xs font-body font-medium tracking-[0.25em] uppercase text-navy/40 select-none">
+  <div class="marquee-wrap">
+    <div class="marquee-track select-none">
       <span class="px-8">✦ Luxury Organic Hair Salon</span>
       <span class="px-8">✦ Sunlighten mPulse Infrared Sauna</span>
       <span class="px-8">✦ Red Light Therapy</span>
@@ -358,7 +179,6 @@
       <span class="px-8">✦ Clean Beauty</span>
       <span class="px-8">✦ Hadley, MA</span>
       <span class="px-8">✦ (413) 387-0110</span>
-      <!-- duplicate for seamless loop -->
       <span class="px-8">✦ Luxury Organic Hair Salon</span>
       <span class="px-8">✦ Sunlighten mPulse Infrared Sauna</span>
       <span class="px-8">✦ Red Light Therapy</span>
@@ -371,235 +191,185 @@
   </div>
 
   <!-- HERO -->
-  <section class="hero-bg min-h-screen flex items-center pt-20">
-    <div class="max-w-6xl mx-auto px-6 py-28 grid md:grid-cols-2 gap-16 items-center">
-      <div>
-        <img src="assets/logo.png" alt="Evolve Beauty Lounge" class="h-28 w-auto object-contain mb-6 mx-auto md:mx-0" />
-        <span class="gold-line md:hidden"></span>
-        <p class="text-gold text-xs font-body font-medium tracking-[0.3em] uppercase mb-6 text-center md:text-left">
-          Luxury Organic Hair Salon — Hadley, MA
-        </p>
-        <h1 class="font-serif text-5xl md:text-6xl lg:text-7xl leading-[1.1] font-light text-white mb-4 text-center md:text-left">
+  <section id="hero" class="hero-bg">
+    <div class="max-w-6xl mx-auto px-6 py-10 md:py-12 grid md:grid-cols-2 gap-10 lg:gap-14 items-center">
+      <div class="hero-copy">
+        <span class="gold-line hero-rule"></span>
+        <p class="label label-dark mb-4">Luxury Organic Hair Salon — Hadley, MA</p>
+        <h1 class="font-serif text-5xl md:text-6xl leading-[1.08] text-white mb-4">
           Where beauty<br />
-          <span class="gold-gradient font-semibold italic">evolves.</span>
+          <span class="gold-gradient italic">evolves.</span>
         </h1>
-        <p class="text-goldlt/70 font-body text-sm leading-relaxed mb-10 max-w-sm mx-auto md:mx-0 text-center md:text-left font-light tracking-wide">
-          Clean, organic haircare in a serene sanctuary. Premium results without compromise.
+        <p class="body-on-navy mb-8 max-w-md mx-auto md:mx-0">
+          Clean, organic haircare, infrared sauna, and red light therapy in a serene sanctuary. Premium results without compromise.
         </p>
-        <div class="flex flex-wrap gap-4 justify-center md:justify-start">
-          <a href="#book"
-             class="bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-8 py-4 hover:bg-goldlt transition-colors">
-            Book an Appointment
-          </a>
-          <a href="#services"
-             class="border border-gold/50 text-goldlt text-xs font-body font-semibold tracking-[0.2em] uppercase px-8 py-4 hover:border-gold hover:text-gold transition-colors">
-            Our Services
-          </a>
+        <div class="hero-actions">
+          <a href="#book" class="btn">Book an Appointment</a>
+          <a href="#services" class="btn btn-outline">Our Services</a>
         </div>
-        <a href="tel:+14133870110" class="block text-goldlt/50 font-body text-sm mt-6 text-center md:text-left hover:text-gold transition-colors">
-          📞 (413) 387-0110
-        </a>
+        <a href="tel:+14133870110" class="hero-phone">(413) 387-0110</a>
       </div>
       <div class="hidden md:block">
-        <div class="relative">
-          <div class="absolute -inset-2 border border-gold/20"></div>
-          <img src="assets/IMG_4057.jpeg" alt="Evolve Beauty Lounge interior" class="w-full h-[560px] object-cover" />
-          <div class="absolute inset-0 bg-gradient-to-t from-navy/40 to-transparent"></div>
-        </div>
+        <img src="assets/IMG_4057.webp" alt="Styling floor at Evolve Beauty Lounge with wood stations, round mirrors, and cognac chairs" width="1600" height="1117" class="hero-photo" />
       </div>
     </div>
   </section>
 
-  <!-- TAGLINE STRIP -->
-  <div class="bg-navy py-5">
-    <p class="text-center text-gold text-xs font-body font-semibold tracking-[0.2em] uppercase flex flex-wrap justify-center gap-x-4 gap-y-1 px-4">
-      <span>Organic Haircare</span><span>·</span><span>Clean Beauty</span><span>·</span><span>Infrared Sauna</span><span>·</span><span>Hadley, MA</span>
-    </p>
-  </div>
+  <p class="tag-strip">Organic Haircare · Clean Beauty · Infrared Sauna · Red Light · Hadley, MA</p>
 
   <!-- SERVICES & PRICING -->
-  <section id="services" class="bg-cream py-28">
-    <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center mb-16 fade-in">
+  <section id="services" class="bg-cream py-16 md:py-24">
+    <div class="max-w-5xl mx-auto px-6">
+      <div class="text-center mb-12 fade-in">
         <span class="gold-line"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">What We Offer</p>
-        <h2 class="font-serif text-5xl font-light text-navy">Our Services</h2>
-        <p class="text-navy/50 font-body text-xs font-light mt-4 tracking-wide">Book hair, sauna, and red light online</p>
+        <p class="label label-light mb-3">What We Offer</p>
+        <h2 class="font-serif text-5xl text-navy">Our Services</h2>
+        <p class="body-copy mt-3">Book hair, sauna, and red light online</p>
       </div>
 
-      <!-- Cuts & Styling -->
-      <div class="fade-in mb-14">
-        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-6 border-b border-gold/30 pb-6">
-          <div class="max-w-xl">
-            <h3 class="font-serif text-3xl font-light text-navy mb-3">Cuts &amp; Styling</h3>
-            <p class="text-navy/60 font-body text-sm leading-relaxed font-light">Precision cuts tailored to your face shape, lifestyle, and vision — from lived-in layers to clean, structured styles, finished with organic products.</p>
+      <div class="menu-block fade-in">
+        <div class="menu-head">
+          <div>
+            <h3>Cuts &amp; Styling</h3>
+            <p class="body-copy">Precision cuts tailored to your face shape, lifestyle, and vision — from lived-in layers to clean, structured styles, finished with organic products.</p>
           </div>
-          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-7 py-3.5 hover:bg-goldlt transition-colors">Click to Book ✦</a>
+          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Click to Book ✦</a>
         </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
-            <div class="price-card p-5 col-span-full sm:col-span-2">
-              <div class="flex justify-between items-start">
-                <div>
-                  <span class="font-body text-sm text-navy font-medium">Luxury Haircut</span>
-                  <p class="text-navy/50 font-body text-xs leading-relaxed mt-1">Relaxing scalp massage, custom cut &amp; treatment included</p>
-                </div>
-                <span class="font-serif text-xl text-navy ml-4 shrink-0">Starting at $95</span>
-              </div>
+        <ul class="menu">
+          <li>
+            <div class="menu-line">
+              <span class="menu-name">Luxury Haircut</span>
+              <span class="menu-leader" aria-hidden="true"></span>
+              <span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$95</span></span>
             </div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Haircut</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$60</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Child's Haircut</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$35</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Bang Trim</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$10</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Blowout</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$45</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Special Occasion Styling</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$180</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Conditioning Treatment</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$20</span></span></div>
-          </div>
-        </div>
+            <p class="menu-note">Relaxing scalp massage, custom cut &amp; treatment included</p>
+          </li>
+          <li><div class="menu-line"><span class="menu-name">Haircut</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$60</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Child's Haircut</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$35</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Bang Trim</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$10</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Blowout</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$45</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Special Occasion Styling</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$180</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Conditioning Treatment</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$20</span></span></div></li>
+        </ul>
+      </div>
 
-      <!-- Color -->
-      <div class="fade-in mb-14">
-        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-6 border-b border-gold/30 pb-6">
-          <div class="max-w-xl">
-            <h3 class="font-serif text-3xl font-light text-navy mb-3">Color</h3>
-            <p class="text-navy/60 font-body text-sm leading-relaxed font-light">Balayage, highlights, full color, toning, and glosses — all done with organic, clean products for results you can feel good about.</p>
+      <div class="menu-block fade-in">
+        <div class="menu-head">
+          <div>
+            <h3>Color</h3>
+            <p class="body-copy">Balayage, highlights, full color, toning, and glosses — all done with organic, clean products for results you can feel good about.</p>
           </div>
-          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-7 py-3.5 hover:bg-goldlt transition-colors">Click to Book ✦</a>
+          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Click to Book ✦</a>
         </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Color Glaze</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$65</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Color Retouch</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$85</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">All Over Color</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$115</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Toner</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$35</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Accent Highlight</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$75</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Face Frame Highlight</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$125</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Partial Highlight</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$170</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Full Highlight</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$190</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Partial Balayage</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$200</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Full Balayage</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$250</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Color Correction</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$300</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Extensions</span><span class="font-body text-sm text-gold">Consultation</span></div>
-          </div>
-        </div>
+        <ul class="menu">
+          <li><div class="menu-line"><span class="menu-name">Color Glaze</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$65</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Color Retouch</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$85</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">All Over Color</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$115</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Toner</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$35</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Accent Highlight</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$75</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Face Frame Highlight</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$125</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Partial Highlight</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$170</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Full Highlight</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$190</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Partial Balayage</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$200</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Full Balayage</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$250</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Color Correction</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$300</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Extensions</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-consult">Consultation</span></span></div></li>
+        </ul>
+      </div>
 
-      <!-- Wellness -->
-      <div class="fade-in mb-8">
-        <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-5 mb-6 border-b border-gold/30 pb-6">
-          <div class="max-w-xl">
-            <h3 class="font-serif text-3xl font-light text-navy mb-3">Sauna &amp; Red Light Therapy</h3>
-            <p class="text-navy/60 font-body text-sm leading-relaxed font-light">Private Sunlighten mPulse infrared sauna with red light included — or add red light therapy as a standalone treatment during your hair service. Detox, heal, and restore.</p>
+      <div class="menu-block fade-in">
+        <div class="menu-head">
+          <div>
+            <h3>Sauna &amp; Red Light Therapy</h3>
+            <p class="body-copy">Private Sunlighten mPulse infrared sauna with red light included — or add red light therapy as a standalone treatment during your hair service. Detox, heal, and restore.</p>
           </div>
-          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="shrink-0 inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-7 py-3.5 hover:bg-goldlt transition-colors">Click to Book ✦</a>
+          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Click to Book ✦</a>
         </div>
-        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3">
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Sauna (red light included)</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$35</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Sauna &amp; Style</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$80</span></span></div>
-            <div class="price-card p-5 flex justify-between items-center"><span class="font-body text-sm text-navy">Red Light Add-on</span><span class="text-right shrink-0 ml-3"><span class="block text-[10px] font-body tracking-wide text-navy/40 uppercase leading-none mb-1">Starting at</span><span class="font-serif text-xl text-navy">$20</span></span></div>
-          </div>
-        </div>
+        <ul class="menu">
+          <li><div class="menu-line"><span class="menu-name">Sauna (red light included)</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$35</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Sauna &amp; Style</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$80</span></span></div></li>
+          <li><div class="menu-line"><span class="menu-name">Red Light Add-on</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$20</span></span></div></li>
+        </ul>
+      </div>
 
-      <p class="text-center text-navy/40 font-body text-xs tracking-wide fade-in">Final pricing for color services determined at consultation. Prices subject to change.</p>
+      <p class="text-center body-copy fade-in">Final pricing for color services determined at consultation. Prices subject to change.</p>
     </div>
   </section>
 
   <!-- HAIR STYLING -->
-  <section class="py-28 bg-offwhite">
+  <section class="py-16 md:py-24 bg-offwhite">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center mb-16 fade-in">
+      <div class="text-center mb-12 fade-in">
         <span class="gold-line"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">The Art of Hair</p>
-        <h2 class="font-serif text-5xl font-light text-navy">Cuts, Color &amp; Styling</h2>
+        <p class="label label-light mb-3">The Art of Hair</p>
+        <h2 class="font-serif text-5xl text-navy">Cuts, Color &amp; Styling</h2>
       </div>
-      <div class="grid md:grid-cols-2 gap-16 items-center mb-10">
-        <!-- Copy -->
+      <div class="grid md:grid-cols-2 gap-12 items-center mb-10">
         <div class="fade-in">
           <span class="block w-12 h-px bg-gold mb-6"></span>
-          <h3 class="font-serif text-4xl font-light text-navy mb-6 leading-tight">
+          <h3 class="font-serif text-4xl text-navy mb-6 leading-tight">
             Precision cuts.<br /><em class="italic">Stunning color.</em>
           </h3>
-          <div class="w-12 h-px bg-gold/40 mb-6"></div>
-          <p class="text-navy/60 font-body text-sm leading-loose font-light mb-6">
+          <p class="body-copy mb-5">
             We specialize in extensions, custom haircuts, and organic dimensional color for all hair types — every service tailored to your texture, lifestyle, and vision.
           </p>
-          <p class="text-navy/60 font-body text-sm leading-loose font-light mb-8">
+          <p class="body-copy mb-8">
             From a precision cut to a full color transformation, each appointment is an intentional, personalized experience delivered with the finest organic products available.
           </p>
-          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-8 py-4 hover:bg-goldlt transition-colors">
-            Book Hair Online ✦
-          </a>
-          <p class="text-navy/40 font-body text-xs mt-3 font-light">Book hair appointments online through GlossGenius</p>
+          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Book Hair Online ✦</a>
+          <p class="body-copy mt-3">Book hair appointments online through GlossGenius</p>
         </div>
-        <!-- Single large photo -->
         <div class="fade-in">
-          <img src="assets/1.jpg" alt="Balayage waves" class="w-full h-80 md:h-[600px] object-contain bg-offwhite" />
+          <img src="assets/1.jpg" alt="Balayage waves" width="686" height="895" loading="lazy" decoding="async" class="w-full h-80 md:h-[560px] object-contain bg-offwhite" />
         </div>
       </div>
-      <!-- Before & After -->
+
       <div class="fade-in mb-12">
         <div class="text-center mb-6">
           <span class="gold-line"></span>
-          <p class="text-gold text-xs font-body tracking-[0.3em] uppercase">The Transformation</p>
+          <p class="label label-light">The Transformation</p>
         </div>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md sm:max-w-none mx-auto">
           <div class="relative overflow-hidden">
-            <img src="assets/IMG_1443.jpg" alt="Before" class="w-full object-cover object-center scale-110 h-[380px] sm:h-[480px] md:h-[520px]" />
-            <div class="absolute bottom-0 left-0 right-0 bg-navy/70 py-2 text-center">
-              <p class="text-gold text-xs font-body tracking-[0.25em] uppercase font-semibold">Before</p>
-            </div>
+            <img src="assets/IMG_1443.webp" alt="Before: long, dark brown wavy hair seen from behind" width="1136" height="1583" loading="lazy" decoding="async" class="w-full object-cover object-center h-[380px] sm:h-[480px] md:h-[520px]" />
+            <p class="shot-label">Before</p>
           </div>
           <div class="relative overflow-hidden">
-            <img src="assets/IMG_1319.jpg" alt="After" class="w-full object-cover object-center scale-110 h-[380px] sm:h-[480px] md:h-[520px]" />
-            <div class="absolute bottom-0 left-0 right-0 bg-navy/70 py-2 text-center">
-              <p class="text-gold text-xs font-body tracking-[0.25em] uppercase font-semibold">After</p>
-            </div>
+            <img src="assets/IMG_1319.webp" alt="After: long silver and ash-blonde waves seen from behind" width="1206" height="1297" loading="lazy" decoding="async" class="w-full object-cover object-center h-[380px] sm:h-[480px] md:h-[520px]" />
+            <p class="shot-label">After</p>
           </div>
         </div>
       </div>
 
-      <!-- Full-width row of hair photos -->
-      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-20 fade-in">
-        <div class="overflow-hidden h-72"><img src="assets/IMG_1318.jpg" alt="Blonde waves"    class="w-full h-72 object-cover object-top scale-110" /></div>
-        <div class="overflow-hidden h-72"><img src="assets/IMG_1319.jpg" alt="Silver balayage" class="w-full h-72 object-cover object-top scale-110" /></div>
-        <div class="overflow-hidden h-72"><img src="assets/IMG_1321.jpg" alt="Blonde balayage" class="w-full h-72 object-cover object-top scale-110" /></div>
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-16 fade-in">
+        <div class="overflow-hidden h-72"><img src="assets/IMG_1318.webp" alt="Blonde waves" width="1206" height="1235" loading="lazy" decoding="async" class="w-full h-72 object-cover object-top" /></div>
+        <div class="overflow-hidden h-72"><img src="assets/IMG_1319.webp" alt="Silver balayage" width="1206" height="1297" loading="lazy" decoding="async" class="w-full h-72 object-cover object-top" /></div>
+        <div class="overflow-hidden h-72"><img src="assets/IMG_1321.jpg" alt="Blonde balayage" width="1206" height="1477" loading="lazy" decoding="async" class="w-full h-72 object-cover object-top" /></div>
       </div>
 
-      <!-- Products strip -->
-      <div class="fade-in border border-gold/30 bg-white p-10 md:p-14">
+      <div class="fade-in border border-gold/40 bg-white p-8 md:p-12">
         <div class="text-center mb-10">
-          <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">What We Use</p>
-          <h3 class="font-serif text-3xl font-light text-navy mb-4">Products we stand behind.</h3>
-          <p class="text-navy/60 font-body text-sm leading-loose font-light max-w-lg mx-auto">
+          <p class="label label-light mb-3">What We Use</p>
+          <h3 class="font-serif text-3xl text-navy mb-4">Products we stand behind.</h3>
+          <p class="body-copy max-w-lg mx-auto">
             Every product at Evolve is chosen with your hair and skin health in mind — clean, organic, and high-performance.
           </p>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-          <div class="border border-gold/20 overflow-hidden">
-            <img src="assets/OIP.webp" alt="Innersense Organic Haircare" class="w-full h-52 object-contain bg-offwhite p-4" />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-4xl mx-auto">
+          <div class="border border-gold/30 overflow-hidden">
+            <img src="assets/OIP.webp" alt="Innersense Organic Haircare" width="241" height="244" loading="lazy" decoding="async" class="w-full h-52 object-contain bg-offwhite p-4" />
             <div class="p-6">
-              <p class="text-gold text-xs font-body tracking-widest uppercase mb-2">Featured</p>
-              <h4 class="font-serif text-xl text-navy mb-2">Innersense</h4>
-              <p class="text-navy/50 font-body text-xs leading-relaxed font-light">Certified organic — sulfate, paraben, and fragrance free. Pure, clean, and high-performance.</p>
+              <p class="label label-light mb-2">Featured</p>
+              <h4 class="font-serif text-2xl text-navy mb-2">Innersense</h4>
+              <p class="body-copy">Certified organic — sulfate, paraben, and fragrance free. Pure, clean, and high-performance.</p>
             </div>
           </div>
-          <div class="border border-gold/20 overflow-hidden">
-            <div class="relative w-full h-52 bg-offwhite">
-              <img src="assets/cult.webp" alt="Cult+King" class="w-full h-52 object-contain p-4" />
-              <div class="absolute inset-0 bg-navy/40 flex items-center justify-center">
-                <span class="bg-gold text-navy font-body text-xs tracking-[0.2em] uppercase font-semibold px-4 py-2">Coming Soon</span>
-              </div>
-            </div>
+          <div class="border border-gold/30 overflow-hidden">
+            <img src="assets/starling.jpg" alt="Starling Skincare" width="320" height="240" loading="lazy" decoding="async" class="w-full h-52 object-contain bg-offwhite p-4" onerror="this.style.display='none'" />
             <div class="p-6">
-              <p class="text-gold text-xs font-body tracking-widest uppercase mb-2">Coming Soon</p>
-              <h4 class="font-serif text-xl text-navy mb-2">Cult+King</h4>
-              <p class="text-navy/50 font-body text-xs leading-relaxed font-light">Clean, intentional haircare beloved by stylists for texture, hold, and effortless finish.</p>
-            </div>
-          </div>
-          <div class="border border-gold/20 overflow-hidden">
-            <img src="assets/starling.jpg" alt="Starling Skincare"
-                 class="w-full h-52 object-contain bg-offwhite p-4"
-                 onerror="this.style.display='none'" />
-            <div class="p-6">
-              <p class="text-gold text-xs font-body tracking-widest uppercase mb-2">Carried</p>
-              <h4 class="font-serif text-xl text-navy mb-2">Starling Skincare</h4>
-              <p class="text-navy/50 font-body text-xs leading-relaxed font-light">Clean, nourishing skincare that keeps your skin healthy and glowing — because what goes on your skin matters as much as the results.</p>
+              <p class="label label-light mb-2">Carried</p>
+              <h4 class="font-serif text-2xl text-navy mb-2">Starling Skincare</h4>
+              <p class="body-copy">Clean, nourishing skincare that keeps your skin healthy and glowing — because what goes on your skin matters as much as the results.</p>
             </div>
           </div>
         </div>
@@ -608,452 +378,372 @@
   </section>
 
   <!-- ABOUT -->
-  <section id="about" class="py-28 bg-navy">
-    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+  <section id="about" class="py-16 md:py-24 bg-navy">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
       <div class="fade-in order-2 md:order-1">
         <div class="relative h-[620px]">
-          <!-- Back photo: top-left -->
-          <img src="assets/IMG_4055.jpeg" alt="Evolve Beauty Lounge lounge area"
-               class="absolute top-0 left-0 w-4/5 h-80 object-cover border-4 border-navy shadow-2xl" />
-          <!-- Front photo: bottom-right, overlapping -->
-          <img src="assets/IMG_4050.jpeg" alt="Evolve Beauty Lounge blue sofa"
-               class="absolute bottom-0 right-0 w-4/5 h-80 object-cover border-4 border-navy shadow-2xl" />
-          <!-- Gold corner accent -->
+          <img src="assets/IMG_4055.webp" alt="Evolve Beauty Lounge lounge area" width="1600" height="1985" loading="lazy" decoding="async" class="absolute top-0 left-0 w-4/5 h-80 object-cover border-4 border-navy shadow-2xl" />
+          <img src="assets/IMG_4050.webp" alt="Evolve Beauty Lounge blue sofa" width="1600" height="1017" loading="lazy" decoding="async" class="absolute bottom-0 right-0 w-4/5 h-80 object-cover border-4 border-navy shadow-2xl" />
           <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-16 h-16 border border-gold/40 pointer-events-none"></div>
         </div>
       </div>
       <div class="fade-in order-1 md:order-2">
         <span class="block w-12 h-px bg-gold mb-6"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">Our Story</p>
-        <h2 class="font-serif text-5xl font-light text-white mb-6 leading-tight">
+        <p class="label label-dark mb-3">Our Story</p>
+        <h2 class="font-serif text-5xl text-white mb-6 leading-tight">
           More than a salon —<br /><em class="italic">a sanctuary.</em>
         </h2>
-        <div class="w-12 h-px bg-gold/40 mb-6"></div>
-        <p class="text-goldlt/60 font-body text-sm leading-loose font-light mb-6">
+        <p class="body-on-navy mb-5">
           Evolve Beauty Lounge is a luxury organic hair salon rooted in clean beauty. We carry Innersense Organic Haircare and Starling Skincare — because what goes on your hair and skin matters as much as the results.
         </p>
-        <p class="text-goldlt/60 font-body text-sm leading-loose font-light mb-10">
+        <p class="body-on-navy mb-8">
           From precision cuts to full color transformations, every service is delivered with intention in a serene, welcoming space designed for you to unwind and evolve.
         </p>
-        <a href="#book"
-           class="inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-8 py-4 hover:bg-goldlt transition-colors">
-          Book a Visit
-        </a>
+        <a href="#book" class="btn">Book a Visit</a>
       </div>
     </div>
   </section>
 
   <!-- SAUNA -->
-  <section class="py-28 bg-navy">
-    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+  <section class="py-16 md:py-24 bg-navy">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
       <div class="fade-in">
         <span class="block w-12 h-px bg-gold mb-6"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">Private Infrared Sauna</p>
-        <h2 class="font-serif text-5xl font-light text-white mb-6 leading-tight">
+        <p class="label label-dark mb-3">Private Infrared Sauna</p>
+        <h2 class="font-serif text-5xl text-white mb-6 leading-tight">
           Heat. Light.<br /><em class="italic">Transformation.</em>
         </h2>
-        <div class="w-12 h-px bg-gold/40 mb-6"></div>
-        <p class="text-goldlt/60 font-body text-sm leading-loose font-light mb-6">
+        <p class="body-on-navy mb-5">
           Our private Sunlighten mPulse infrared sauna is one of the most advanced wellness tools available. Unlike traditional saunas, the mPulse delivers a precise blend of near, mid, and far infrared wavelengths — each targeting different layers of the body for maximum benefit. Red light therapy is included with every sauna session.
         </p>
-        <p class="text-goldlt/60 font-body text-sm leading-loose font-light mb-6">
+        <p class="body-on-navy mb-5">
           Prefer to stay in the chair? Red light therapy is also offered as a standalone add-on during your hair service — so you can glow from the inside out while you get your hair done.
         </p>
-        <ul class="space-y-3 mb-10">
-          <li class="flex items-start gap-3 text-goldlt/70 font-body text-sm font-light">
-            <span class="text-gold mt-0.5">✦</span> Detox &amp; deep cleanse at the cellular level
-          </li>
-          <li class="flex items-start gap-3 text-goldlt/70 font-body text-sm font-light">
-            <span class="text-gold mt-0.5">✦</span> Red light therapy for skin, collagen &amp; recovery
-          </li>
-          <li class="flex items-start gap-3 text-goldlt/70 font-body text-sm font-light">
-            <span class="text-gold mt-0.5">✦</span> Stress relief &amp; full-body relaxation
-          </li>
-          <li class="flex items-start gap-3 text-goldlt/70 font-body text-sm font-light">
-            <span class="text-gold mt-0.5">✦</span> Private, serene session — just for you
-          </li>
+        <ul class="space-y-3 mb-8">
+          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Detox &amp; deep cleanse at the cellular level</li>
+          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Red light therapy for skin, collagen &amp; recovery</li>
+          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Stress relief &amp; full-body relaxation</li>
+          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Private, serene session — just for you</li>
         </ul>
-        <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-8 py-4 hover:bg-goldlt transition-colors">
-          Book a Session
-        </a>
+        <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Book a Session</a>
       </div>
       <div class="fade-in grid grid-cols-1 sm:grid-cols-2 gap-3">
-        <img src="assets/unnamed.jpg"   alt="Sunlighten mPulse red light sauna" class="w-full aspect-[3/4] object-cover" />
-        <img src="assets/IMG_6200.jpeg" alt="Infrared sauna"                    class="w-full aspect-[3/4] object-cover sm:mt-8" />
-        <img src="assets/IMG_1444.jpg"  alt="Red light therapy treatment"       class="w-full aspect-[3/4] object-cover sm:col-span-2 sm:aspect-[2/1] object-center" />
+        <img src="assets/unnamed.webp" alt="Sunlighten mPulse red light sauna" width="1600" height="2133" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover" />
+        <img src="assets/IMG_6200.webp" alt="Infrared sauna" width="1600" height="1200" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover sm:mt-8" />
+        <img src="assets/IMG_1444.webp" alt="Red light therapy treatment" width="1183" height="1592" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover sm:col-span-2 sm:aspect-[2/1] object-center" />
       </div>
     </div>
   </section>
 
   <!-- MEET THE OWNER -->
-  <section class="py-28 bg-cream">
-    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+  <section class="py-16 md:py-24 bg-cream">
+    <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
       <div class="fade-in">
         <div class="relative">
-          <div class="absolute -inset-2 border border-gold/20"></div>
-          <img src="assets/sarah-blackmore.jpg" alt="Sarah Blackmore, founder and lead stylist at Evolve Beauty Lounge"
-               loading="lazy" decoding="async"
-               class="w-full aspect-square object-cover object-top"
-               onerror="this.parentElement.innerHTML='<div class=\'w-full aspect-square bg-offwhite border border-gold/20 flex items-center justify-center\'><p class=\'text-navy/30 font-body text-xs tracking-widest uppercase\'>Add owner photo</p></div>'" />
+          <div class="absolute -inset-2 border border-gold/30"></div>
+          <img src="assets/sarah-blackmore.jpg" alt="Sarah Blackmore, founder and lead stylist at Evolve Beauty Lounge" width="939" height="1000" loading="lazy" decoding="async" class="w-full aspect-square object-cover object-top" />
         </div>
       </div>
       <div class="fade-in">
         <span class="block w-12 h-px bg-gold mb-6"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">Meet the Owner</p>
-        <h2 class="font-serif text-5xl font-light text-navy mb-2 leading-tight">
-          Sarah Blackmore
-        </h2>
-        <p class="font-body text-xs text-gold tracking-widest uppercase mb-6">Founder & Lead Stylist</p>
-        <div class="w-12 h-px bg-gold/40 mb-6"></div>
-        <p class="text-navy/60 font-body text-sm leading-loose font-light mb-6">
+        <p class="label label-light mb-3">Meet the Owner</p>
+        <h2 class="font-serif text-5xl text-navy mb-2 leading-tight">Sarah Blackmore</h2>
+        <p class="label label-light mb-6">Founder &amp; Lead Stylist</p>
+        <p class="body-copy mb-5">
           With a passion for clean beauty and a commitment to making every client feel their best, Sarah's vision for Evolve Beauty Lounge was simple — create a space where luxury, wellness, and organic haircare come together under one roof.
         </p>
-        <p class="text-navy/60 font-body text-sm leading-loose font-light mb-10">
+        <p class="body-copy mb-8">
           Every service Sarah delivers is done with intention, care, and the finest products available — because you deserve nothing less.
         </p>
-        <a href="#book" class="inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-8 py-4 hover:bg-goldlt transition-colors">
-          Book with Me
-        </a>
+        <a href="#book" class="btn">Book with Me</a>
       </div>
     </div>
   </section>
 
   <!-- TESTIMONIALS -->
-  <section class="py-28 bg-offwhite">
+  <section class="py-16 md:py-24 bg-offwhite">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center mb-16 fade-in">
+      <div class="text-center mb-12 fade-in">
         <span class="gold-line"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">Client Love</p>
-        <h2 class="font-serif text-5xl font-light text-navy">What They're Saying</h2>
+        <p class="label label-light mb-3">Client Love</p>
+        <h2 class="font-serif text-5xl text-navy">What They're Saying</h2>
       </div>
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="fade-in bg-white border border-gold/20 p-8">
-          <p class="stars text-lg mb-4">★★★★★</p>
-          <p class="text-navy/70 font-body text-sm leading-loose font-light mb-6 italic">"I've never felt more confident walking out of a salon. Sarah is incredibly talented and genuinely cares about your hair health. The sauna after my appointment was the perfect finishing touch."</p>
-          <div class="border-t border-gold/20 pt-4">
-            <p class="text-navy font-body text-xs font-semibold tracking-wide">— Emily R.</p>
-            <p class="text-gold text-xs font-body">Hair Color & Sauna</p>
+        <div class="fade-in bg-white border border-gold/30 p-8">
+          <p class="stars mb-4" aria-label="5 stars">★★★★★</p>
+          <p class="body-copy italic mb-6">"I've never felt more confident walking out of a salon. Sarah is incredibly talented and genuinely cares about your hair health. The sauna after my appointment was the perfect finishing touch."</p>
+          <div class="border-t border-gold/30 pt-4">
+            <p class="body-copy font-semibold">— Emily R.</p>
+            <p class="label label-light mt-1">Hair Color &amp; Sauna</p>
           </div>
         </div>
-        <div class="fade-in bg-white border border-gold/20 p-8">
-          <p class="stars text-lg mb-4">★★★★★</p>
-          <p class="text-navy/70 font-body text-sm leading-loose font-light mb-6 italic">"The most beautiful salon I've ever been to. The vibe is so luxurious but also so welcoming. My balayage turned out absolutely stunning — exactly what I wanted. 10/10 recommend."</p>
-          <div class="border-t border-gold/20 pt-4">
-            <p class="text-navy font-body text-xs font-semibold tracking-wide">— Jess M.</p>
-            <p class="text-gold text-xs font-body">Balayage</p>
+        <div class="fade-in bg-white border border-gold/30 p-8">
+          <p class="stars mb-4" aria-label="5 stars">★★★★★</p>
+          <p class="body-copy italic mb-6">"The most beautiful salon I've ever been to. The vibe is so luxurious but also so welcoming. My balayage turned out absolutely stunning — exactly what I wanted. 10/10 recommend."</p>
+          <div class="border-t border-gold/30 pt-4">
+            <p class="body-copy font-semibold">— Jess M.</p>
+            <p class="label label-light mt-1">Balayage</p>
           </div>
         </div>
-        <div class="fade-in bg-white border border-gold/20 p-8">
-          <p class="stars text-lg mb-4">★★★★★</p>
-          <p class="text-navy/70 font-body text-sm leading-loose font-light mb-6 italic">"I came in for red light therapy and ended up booking a haircut too. Sarah is so knowledgeable about organic products and her passion really shows. This place is a hidden gem in Hadley."</p>
-          <div class="border-t border-gold/20 pt-4">
-            <p class="text-navy font-body text-xs font-semibold tracking-wide">— Lindsey K.</p>
-            <p class="text-gold text-xs font-body">Red Light Therapy & Cut</p>
+        <div class="fade-in bg-white border border-gold/30 p-8">
+          <p class="stars mb-4" aria-label="5 stars">★★★★★</p>
+          <p class="body-copy italic mb-6">"I came in for red light therapy and ended up booking a haircut too. Sarah is so knowledgeable about organic products and her passion really shows. This place is a hidden gem in Hadley."</p>
+          <div class="border-t border-gold/30 pt-4">
+            <p class="body-copy font-semibold">— Lindsey K.</p>
+            <p class="label label-light mt-1">Red Light Therapy &amp; Cut</p>
           </div>
         </div>
       </div>
-      <div class="text-center mt-14 fade-in">
-        <p class="text-navy/60 font-body text-sm font-light mb-5">Loved your visit? We'd be so grateful if you'd share it.</p>
-        <a href="https://g.page/r/Ca3zisNBaISeEBM/review" target="_blank" rel="noopener noreferrer" class="inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-8 py-4 hover:bg-goldlt transition-colors">
-          Write a Review ★
-        </a>
+      <div class="text-center mt-12 fade-in">
+        <p class="body-copy mb-5">Loved your visit? We'd be so grateful if you'd share it.</p>
+        <a href="https://g.page/r/Ca3zisNBaISeEBM/review" target="_blank" rel="noopener noreferrer" class="btn">Write a Review ★</a>
       </div>
     </div>
   </section>
 
   <!-- FAQ -->
-  <section class="py-28 bg-navy">
+  <section class="py-16 md:py-24 bg-navy">
     <div class="max-w-3xl mx-auto px-6">
-      <div class="text-center mb-16 fade-in">
+      <div class="text-center mb-12 fade-in">
         <span class="gold-line"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">Got Questions?</p>
-        <h2 class="font-serif text-5xl font-light text-white">FAQ</h2>
+        <p class="label label-dark mb-3">Got Questions?</p>
+        <h2 class="font-serif text-5xl text-white">FAQ</h2>
       </div>
-      <div class="space-y-4 fade-in">
-
-        <details class="group border border-gold/20 bg-navymd">
-          <summary class="flex justify-between items-center px-6 py-5 cursor-pointer text-white font-body text-sm font-medium list-none">
-            How do I book an appointment?
-            <span class="text-gold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
-          </summary>
-          <p class="px-6 pb-5 text-goldlt/60 font-body text-sm font-light leading-loose">Book hair, sauna, and red light therapy online through GlossGenius using the Book Now button. You can also call us at (413) 387-0110.</p>
+      <div class="space-y-3 fade-in faq">
+        <details class="group border border-gold/30 bg-navymd">
+          <summary>How do I book an appointment? <span class="group-open:rotate-45 transition-transform duration-200" aria-hidden="true">+</span></summary>
+          <p class="body-on-navy">Book hair, sauna, and red light therapy online through GlossGenius using the Book Now button. You can also call us at (413) 387-0110.</p>
         </details>
-
-        <details class="group border border-gold/20 bg-navymd">
-          <summary class="flex justify-between items-center px-6 py-5 cursor-pointer text-white font-body text-sm font-medium list-none">
-            What is your cancellation policy?
-            <span class="text-gold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
-          </summary>
-          <p class="px-6 pb-5 text-goldlt/60 font-body text-sm font-light leading-loose">We ask for at least 24 hours notice for cancellations or rescheduling. Late cancellations or no-shows may be subject to a fee. We appreciate your understanding — it helps us serve all our clients well.</p>
+        <details class="group border border-gold/30 bg-navymd">
+          <summary>What is your cancellation policy? <span class="group-open:rotate-45 transition-transform duration-200" aria-hidden="true">+</span></summary>
+          <p class="body-on-navy">We ask for at least 24 hours notice for cancellations or rescheduling. Late cancellations or no-shows may be subject to a fee. We appreciate your understanding — it helps us serve all our clients well.</p>
         </details>
-
-        <details class="group border border-gold/20 bg-navymd">
-          <summary class="flex justify-between items-center px-6 py-5 cursor-pointer text-white font-body text-sm font-medium list-none">
-            How long does a color service take?
-            <span class="text-gold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
-          </summary>
-          <p class="px-6 pb-5 text-goldlt/60 font-body text-sm font-light leading-loose">Color services vary depending on the technique. A full balayage or highlight service typically takes 2.5–4 hours. We'll give you a more accurate time estimate during your consultation.</p>
+        <details class="group border border-gold/30 bg-navymd">
+          <summary>How long does a color service take? <span class="group-open:rotate-45 transition-transform duration-200" aria-hidden="true">+</span></summary>
+          <p class="body-on-navy">Color services vary depending on the technique. A full balayage or highlight service typically takes 2.5–4 hours. We'll give you a more accurate time estimate during your consultation.</p>
         </details>
-
-        <details class="group border border-gold/20 bg-navymd">
-          <summary class="flex justify-between items-center px-6 py-5 cursor-pointer text-white font-body text-sm font-medium list-none">
-            How long is an infrared sauna session?
-            <span class="text-gold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
-          </summary>
-          <p class="px-6 pb-5 text-goldlt/60 font-body text-sm font-light leading-loose">Sessions are typically 30–45 minutes. First-timers may want to start with a shorter session. All sauna sessions are private and sanitized between each use.</p>
+        <details class="group border border-gold/30 bg-navymd">
+          <summary>How long is an infrared sauna session? <span class="group-open:rotate-45 transition-transform duration-200" aria-hidden="true">+</span></summary>
+          <p class="body-on-navy">Sessions are typically 30–45 minutes. First-timers may want to start with a shorter session. All sauna sessions are private and sanitized between each use.</p>
         </details>
-
-        <details class="group border border-gold/20 bg-navymd">
-          <summary class="flex justify-between items-center px-6 py-5 cursor-pointer text-white font-body text-sm font-medium list-none">
-            Where are you located and is there parking?
-            <span class="text-gold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
-          </summary>
-          <p class="px-6 pb-5 text-goldlt/60 font-body text-sm font-light leading-loose">We're located at 106 Russell St, Hadley, MA. There is free parking available on site.</p>
+        <details class="group border border-gold/30 bg-navymd">
+          <summary>Where are you located and is there parking? <span class="group-open:rotate-45 transition-transform duration-200" aria-hidden="true">+</span></summary>
+          <p class="body-on-navy">We're located at 106 Russell St, Hadley, MA. There is free parking available on site.</p>
         </details>
-
-        <details class="group border border-gold/20 bg-navymd">
-          <summary class="flex justify-between items-center px-6 py-5 cursor-pointer text-white font-body text-sm font-medium list-none">
-            Do you take walk-ins?
-            <span class="text-gold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
-          </summary>
-          <p class="px-6 pb-5 text-goldlt/60 font-body text-sm font-light leading-loose">We recommend booking in advance to secure your preferred time, but we welcome walk-ins based on availability. Give us a call at (413) 387-0110 to check same-day availability.</p>
+        <details class="group border border-gold/30 bg-navymd">
+          <summary>Do you take walk-ins? <span class="group-open:rotate-45 transition-transform duration-200" aria-hidden="true">+</span></summary>
+          <p class="body-on-navy">We recommend booking in advance to secure your preferred time, but we welcome walk-ins based on availability. Give us a call at (413) 387-0110 to check same-day availability.</p>
         </details>
-
-        <details class="group border border-gold/20 bg-navymd">
-          <summary class="flex justify-between items-center px-6 py-5 cursor-pointer text-white font-body text-sm font-medium list-none">
-            Why do you use organic products?
-            <span class="text-gold text-lg group-open:rotate-45 transition-transform duration-200">+</span>
-          </summary>
-          <p class="px-6 pb-5 text-goldlt/60 font-body text-sm font-light leading-loose">We believe what goes on your hair and skin matters. Our products — including Innersense Organic Haircare, Cult+King, and Starling — are free of harsh chemicals, sulfates, and parabens. You get beautiful results without compromising your health.</p>
+        <details class="group border border-gold/30 bg-navymd">
+          <summary>Why do you use organic products? <span class="group-open:rotate-45 transition-transform duration-200" aria-hidden="true">+</span></summary>
+          <p class="body-on-navy">We believe what goes on your hair and skin matters. Our products — including Innersense Organic Haircare, Cult+King, and Starling — are free of harsh chemicals, sulfates, and parabens. You get beautiful results without compromising your health.</p>
         </details>
-
       </div>
     </div>
   </section>
 
   <!-- FIND US -->
   <section class="bg-cream">
-    <div class="max-w-6xl mx-auto px-6 py-28">
-      <div class="text-center mb-12 fade-in">
+    <div class="max-w-6xl mx-auto px-6 py-16 md:py-24">
+      <div class="text-center mb-10 fade-in">
         <span class="gold-line"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">Find Us</p>
-        <h2 class="font-serif text-5xl font-light text-navy">106 Russell St, Hadley, MA</h2>
+        <p class="label label-light mb-3">Find Us</p>
+        <h2 class="font-serif text-5xl text-navy">106 Russell St, Hadley, MA</h2>
       </div>
-      <div class="fade-in w-full h-96 border border-gold/20 overflow-hidden">
+      <div class="fade-in w-full border border-gold/30 overflow-hidden">
         <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2946.6!2d-72.5766!3d42.3626!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e6d0!2s106+Russell+St%2C+Hadley%2C+MA!5e0!3m2!1sen!2sus!4v1"
-          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade">
+          class="map-frame"
+          title="Map of Evolve Beauty Lounge at 106 Russell St, Hadley, MA"
+          src="https://www.google.com/maps?q=Evolve%20Beauty%20Lounge%20106%20Russell%20St%2C%20Hadley%2C%20MA&amp;output=embed"
+          width="600"
+          height="384"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen>
         </iframe>
       </div>
-      <div class="flex flex-wrap justify-center gap-8 mt-8 fade-in">
-        <a href="https://maps.google.com/?q=106+Russell+St+Hadley+MA" target="_blank" rel="noopener"
-           class="inline-block border border-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-8 py-4 hover:bg-gold transition-colors">
-          Get Directions
-        </a>
-        <a href="tel:+14133870110"
-           class="inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-8 py-4 hover:bg-goldlt transition-colors">
-          📞 (413) 387-0110
-        </a>
-        <a href="mailto:hello@evolvebeautylounge.info"
-           class="inline-block border border-gold text-navy text-xs font-body font-medium px-8 py-4 hover:bg-gold transition-colors">
-          hello@evolvebeautylounge.info
-        </a>
+      <div class="find-actions mt-8 fade-in">
+        <a href="https://maps.google.com/?q=106+Russell+St+Hadley+MA" target="_blank" rel="noopener" class="btn btn-outline-ink">Get Directions</a>
+        <a href="tel:+14133870110" class="btn">(413) 387-0110</a>
+        <a href="mailto:hello@evolvebeautylounge.info" class="btn btn-outline-ink btn-literal">hello@evolvebeautylounge.info</a>
       </div>
     </div>
   </section>
 
   <!-- GALLERY -->
-  <section id="gallery" class="py-28 bg-offwhite">
+  <section id="gallery" class="py-16 md:py-24 bg-offwhite">
     <div class="max-w-6xl mx-auto px-6">
-      <div class="text-center mb-16 fade-in">
+      <div class="text-center mb-12 fade-in">
         <span class="gold-line"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">Our Work</p>
-        <h2 class="font-serif text-5xl font-light text-navy">Gallery</h2>
+        <p class="label label-light mb-3">Our Work</p>
+        <h2 class="font-serif text-5xl text-navy">Gallery</h2>
       </div>
-      <!-- Static gallery grid -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 fade-in mb-16">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 fade-in mb-14">
         <div class="gallery-img col-span-2 row-span-2">
-          <img src="assets/IMG_4051.jpeg" alt="Salon styling stations" class="w-full h-full object-cover" />
+          <img src="assets/IMG_4051.webp" alt="Salon styling stations" width="1600" height="1302" loading="lazy" decoding="async" class="w-full h-full object-cover" />
         </div>
-        <div class="gallery-img aspect-square"><img src="assets/1.jpg"         alt="Balayage hair"    class="w-full h-full object-cover" /></div>
-        <div class="gallery-img aspect-square"><img src="assets/IMG_1318.jpg"  alt="Blonde waves"     class="w-full h-full object-cover" /></div>
-        <div class="gallery-img aspect-square"><img src="assets/IMG_1319.jpg"  alt="Silver balayage"  class="w-full h-full object-cover" /></div>
-        <div class="gallery-img aspect-square"><img src="assets/IMG_1321.jpg"  alt="Blonde balayage"  class="w-full h-full object-cover" /></div>
-        <div class="gallery-img aspect-square"><img src="assets/IMG_6200.jpeg" alt="Infrared sauna"   class="w-full h-full object-cover" /></div>
-        <div class="gallery-img aspect-square"><img src="assets/IMG_4054.jpeg" alt="Salon interior"   class="w-full h-full object-cover" /></div>
-        <div class="gallery-img col-span-2" style="aspect-ratio:2/1"><img src="assets/IMG_4050.jpeg" alt="Salon lounge" class="w-full h-full object-cover" /></div>
+        <div class="gallery-img aspect-square"><img src="assets/1.jpg" alt="Balayage hair" width="686" height="895" loading="lazy" decoding="async" class="w-full h-full object-cover" /></div>
+        <div class="gallery-img aspect-square"><img src="assets/IMG_1318.webp" alt="Blonde waves" width="1206" height="1235" loading="lazy" decoding="async" class="w-full h-full object-cover" /></div>
+        <div class="gallery-img aspect-square"><img src="assets/IMG_1319.webp" alt="Silver balayage" width="1206" height="1297" loading="lazy" decoding="async" class="w-full h-full object-cover" /></div>
+        <div class="gallery-img aspect-square"><img src="assets/IMG_1321.jpg" alt="Blonde balayage" width="1206" height="1477" loading="lazy" decoding="async" class="w-full h-full object-cover" /></div>
+        <div class="gallery-img aspect-square"><img src="assets/IMG_6200.webp" alt="Infrared sauna" width="1600" height="1200" loading="lazy" decoding="async" class="w-full h-full object-cover" /></div>
+        <div class="gallery-img aspect-square"><img src="assets/IMG_4054.webp" alt="Powder room with iridescent wallpaper, an oval mirror, and a cobalt blue vessel sink" width="1600" height="2133" loading="lazy" decoding="async" class="w-full h-full object-cover" /></div>
+        <div class="gallery-img col-span-2" style="aspect-ratio:2/1"><img src="assets/IMG_4050.webp" alt="Salon lounge" width="1600" height="1017" loading="lazy" decoding="async" class="w-full h-full object-cover" /></div>
       </div>
 
-      <!-- Live Instagram Feed -->
-      <div class="fade-in text-center mb-8">
+      <div class="fade-in text-center">
         <span class="gold-line"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-2">Latest From Instagram</p>
-        <a href="https://www.instagram.com/evolve_beautylounge" target="_blank" rel="noopener"
-           class="inline-flex items-center gap-2 text-navy/40 hover:text-gold font-body text-xs tracking-widest uppercase mb-8 transition-colors">
-          <svg xmlns="http://www.w3.org/2000/svg" class="w-3 h-3" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          @evolve_beautylounge
-        </a>
-      </div>
-
-      <!-- ================================================
-           LIVE INSTAGRAM FEED (LightWidget)
-           To set up:
-           1. Go to lightwidget.com
-           2. Connect your Instagram account (@evolve_beautylounge)
-           3. Customize the layout (grid, 3-6 columns recommended)
-           4. Copy the embed code and paste it below
-      ================================================ -->
-      <div class="fade-in">
-        <!-- PASTE LIGHTWIDGET EMBED CODE BELOW -->
-
-        <!-- END LIGHTWIDGET EMBED CODE -->
+        <p class="label label-light mb-5">Latest from Instagram</p>
+        <a href="https://www.instagram.com/evolve_beautylounge" target="_blank" rel="noopener noreferrer" class="btn btn-outline-ink btn-literal">Follow @evolve_beautylounge</a>
       </div>
     </div>
   </section>
 
   <!-- BOOKING -->
-  <section id="book" class="py-28 bg-navy">
+  <section id="book" class="py-16 md:py-24 bg-navy">
     <div class="max-w-3xl mx-auto px-6 text-center">
-      <div class="fade-in mb-14">
+      <div class="fade-in mb-10">
         <span class="gold-line"></span>
-        <p class="text-gold text-xs font-body tracking-[0.3em] uppercase mb-4">Ready to Glow?</p>
-        <h2 class="font-serif text-5xl font-light text-white mb-4">Book Your Appointment</h2>
-        <div class="divider my-6"></div>
-        <p class="text-goldlt/60 font-body text-sm leading-relaxed font-light max-w-md mx-auto">
-          Book hair, sauna, and red light therapy online through GlossGenius. You can also call us at <a href="tel:+14133870110" class="text-gold hover:text-goldlt">(413) 387-0110</a>.
+        <p class="label label-dark mb-3">Ready to Glow?</p>
+        <h2 class="font-serif text-5xl text-white mb-4">Book Your Appointment</h2>
+        <p class="body-on-navy max-w-md mx-auto">
+          Book hair, sauna, and red light therapy online through GlossGenius. You can also call us at <a href="tel:+14133870110" class="text-goldon underline">(413) 387-0110</a>.
         </p>
       </div>
-
-      <div class="fade-in bg-navymd border border-gold/20 p-10">
-        <p class="font-serif text-2xl font-light text-white mb-2">Hair, Sauna &amp; Red Light</p>
-        <p class="text-goldlt/50 font-body text-xs tracking-widest uppercase mb-8">Book online through GlossGenius</p>
-        <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="inline-block bg-gold text-navy text-xs font-body font-semibold tracking-[0.2em] uppercase px-10 py-4 hover:bg-goldlt transition-colors">
-          Book Online ✦
-        </a>
+      <div class="fade-in bg-navymd border border-gold/30 p-8 md:p-10">
+        <p class="font-serif text-3xl text-white mb-2">Hair, Sauna &amp; Red Light</p>
+        <p class="label label-dark mb-6">Book online through GlossGenius</p>
+        <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Book Online ✦</a>
       </div>
-
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="bg-navy border-t border-gold/20 pt-20 pb-10">
-    <div class="max-w-6xl mx-auto px-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+  <footer class="site-footer">
+    <div class="max-w-6xl mx-auto px-6 pt-14 pb-8 footer-grid">
       <div>
-        <img src="assets/logo.png" alt="Evolve Beauty Lounge" class="h-16 w-auto object-contain mb-4 opacity-90" />
-        <p class="text-goldlt/50 font-body text-xs leading-relaxed font-light tracking-wide">
-          Premium beauty services in a space made for you.
-        </p>
+        <a href="#hero" class="logo-badge logo-footer" aria-label="Evolve Beauty Lounge, home">
+          <img src="assets/logo-mark.webp" alt="Evolve Beauty Lounge" width="640" height="396" loading="lazy" decoding="async" />
+        </a>
+        <p class="footer-blurb mt-4 max-w-xs">Premium beauty services in a space made for you.</p>
       </div>
       <div>
-        <p class="text-gold text-xs font-body font-semibold tracking-[0.3em] uppercase mb-6">Navigate</p>
-        <ul class="space-y-3 font-body text-xs text-goldlt/50 tracking-wide">
-          <li><a href="#services" class="hover:text-gold transition-colors">Services</a></li>
-          <li><a href="#about"    class="hover:text-gold transition-colors">About</a></li>
-          <li><a href="#gallery"  class="hover:text-gold transition-colors">Gallery</a></li>
-          <li><a href="#book"     class="hover:text-gold transition-colors">Book Now</a></li>
+        <p class="footer-label">Navigate</p>
+        <ul class="footer-links">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#book">Book Now</a></li>
         </ul>
       </div>
       <div>
-        <p class="text-gold text-xs font-body font-semibold tracking-[0.3em] uppercase mb-6">Contact</p>
-        <ul class="space-y-3 font-body text-xs text-goldlt/50 tracking-wide font-light">
+        <p class="footer-label">Contact</p>
+        <ul class="footer-links">
           <li>106 Russell St, Hadley, MA</li>
-          <li><a href="tel:+14133870110" class="hover:text-gold transition-colors">(413) 387-0110</a></li>
-          <li><a href="mailto:hello@evolvebeautylounge.info" class="hover:text-gold transition-colors">hello@evolvebeautylounge.info</a></li>
-          <li class="pt-2 flex gap-4">
-            <a href="https://www.instagram.com/evolve_beautylounge" target="_blank" rel="noopener" class="hover:text-gold transition-colors">Instagram</a>
-            <a href="https://www.facebook.com/EvolveBeautyLounge" target="_blank" rel="noopener" class="hover:text-gold transition-colors">Facebook</a>
+          <li><a href="tel:+14133870110">(413) 387-0110</a></li>
+          <li><a href="mailto:hello@evolvebeautylounge.info">hello@evolvebeautylounge.info</a></li>
+          <li class="social-links">
+            <a href="https://www.instagram.com/evolve_beautylounge" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/EvolveBeautyLounge" target="_blank" rel="noopener">Facebook</a>
           </li>
         </ul>
       </div>
-    </div>
       <div>
-        <p class="text-gold text-xs font-body font-semibold tracking-[0.3em] uppercase mb-6 text-center">Hours</p>
-        <div class="flex justify-center">
-          <ul class="space-y-2 font-body text-xs text-goldlt/50 font-light">
-            <li class="flex gap-4"><span class="w-24">Monday</span><span>11am – 5pm</span></li>
-            <li class="flex gap-4"><span class="w-24">Tuesday</span><span>10am – 5pm</span></li>
-            <li class="flex gap-4"><span class="w-24">Wednesday</span><span class="text-goldlt/30">Closed</span></li>
-            <li class="flex gap-4"><span class="w-24">Thursday</span><span>11am – 8pm</span></li>
-            <li class="flex gap-4"><span class="w-24">Friday</span><span>10am – 5pm</span></li>
-            <li class="flex gap-4"><span class="w-24">Saturday</span><span class="text-goldlt/30">Closed</span></li>
-            <li class="flex gap-4"><span class="w-24">Sunday</span><span class="text-goldlt/30">Closed</span></li>
-          </ul>
-        </div>
+        <p class="footer-label">Hours</p>
+        <ul class="hours">
+          <li><span>Monday</span><span>11am – 5pm</span></li>
+          <li><span>Tuesday</span><span>10am – 5pm</span></li>
+          <li><span>Wednesday</span><span>Closed</span></li>
+          <li><span>Thursday</span><span>11am – 8pm</span></li>
+          <li><span>Friday</span><span>10am – 5pm</span></li>
+          <li><span>Saturday</span><span>Closed</span></li>
+          <li><span>Sunday</span><span>Closed</span></li>
+        </ul>
       </div>
     </div>
-    <div class="max-w-6xl mx-auto px-6 pt-8 border-t border-gold/10 font-body text-xs">
-      <div class="flex flex-wrap justify-between items-center gap-4">
-        <p class="text-gold/20 tracking-widest uppercase">&copy; 2026 Evolve Beauty Lounge. All rights reserved.</p>
-        <div class="flex flex-wrap gap-4 text-gold/30">
-          <a href="privacy.html" class="hover:text-gold transition-colors tracking-wide">Privacy Policy</a>
-          <a href="terms.html"   class="hover:text-gold transition-colors tracking-wide">Terms of Service</a>
-          <a href="https://gowebautomations.com" target="_blank" rel="noopener" class="hover:text-gold transition-colors tracking-wide">Built by GoWebAutomations</a>
-        </div>
+    <div class="max-w-6xl mx-auto px-6 py-6 legal-bar flex flex-wrap justify-between items-start gap-4">
+      <p>&copy; 2026 Evolve Beauty Lounge. All rights reserved.</p>
+      <div class="legal-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="https://gowebautomations.com" target="_blank" rel="noopener">Built by GoWebAutomations</a>
       </div>
     </div>
   </footer>
 
   <script>
-    // PAGE LOADER
-    window.addEventListener('load', () => {
-      setTimeout(() => document.getElementById('loader').classList.add('hide'), 800);
-    });
+    function hideLoader() {
+      var loader = document.getElementById('loader');
+      if (loader) loader.classList.add('hide');
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', function () { setTimeout(hideLoader, 200); });
+    } else {
+      setTimeout(hideLoader, 200);
+    }
 
-    // FADE-IN ON SCROLL
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('visible'); });
     }, { threshold: 0.1 });
-    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    document.querySelectorAll('.fade-in').forEach(function (el) { observer.observe(el); });
 
-    // MOBILE MENU
-    const btn       = document.getElementById('menu-btn');
-    const menu      = document.getElementById('mobile-menu');
-    const iconOpen  = document.getElementById('icon-open');
-    const iconClose = document.getElementById('icon-close');
-    btn.addEventListener('click', () => {
-      menu.classList.toggle('hidden');
-      iconOpen.classList.toggle('hidden');
-      iconClose.classList.toggle('hidden');
+    var btn = document.getElementById('menu-btn');
+    var menu = document.getElementById('mobile-menu');
+    var iconOpen = document.getElementById('icon-open');
+    var iconClose = document.getElementById('icon-close');
+    function setMenu(open) {
+      menu.classList.toggle('hidden', !open);
+      iconOpen.classList.toggle('hidden', open);
+      iconClose.classList.toggle('hidden', !open);
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    }
+    btn.addEventListener('click', function () {
+      setMenu(menu.classList.contains('hidden'));
     });
-    document.querySelectorAll('.mobile-link').forEach(link => {
-      link.addEventListener('click', () => {
-        menu.classList.add('hidden');
-        iconOpen.classList.remove('hidden');
-        iconClose.classList.add('hidden');
-      });
+    document.querySelectorAll('.mobile-link').forEach(function (link) {
+      link.addEventListener('click', function () { setMenu(false); });
     });
 
-    // LIGHTBOX
-    const lightbox     = document.getElementById('lightbox');
-    const lightboxImg  = document.getElementById('lightbox-img');
-    const lightboxClose= document.getElementById('lightbox-close');
-    document.querySelectorAll('.gallery-img').forEach(div => {
-      div.addEventListener('click', () => {
-        const src = div.querySelector('img').src;
-        const alt = div.querySelector('img').alt;
-        lightboxImg.src = src;
-        lightboxImg.alt = alt;
+    var lightbox = document.getElementById('lightbox');
+    var lightboxImg = document.getElementById('lightbox-img');
+    var lightboxClose = document.getElementById('lightbox-close');
+    document.querySelectorAll('.gallery-img').forEach(function (div) {
+      div.addEventListener('click', function () {
+        var img = div.querySelector('img');
+        lightboxImg.src = img.currentSrc || img.src;
+        lightboxImg.alt = img.alt;
         lightbox.classList.add('open');
         document.body.style.overflow = 'hidden';
       });
     });
     lightboxClose.addEventListener('click', closeLightbox);
-    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
-    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLightbox(); });
     function closeLightbox() {
       lightbox.classList.remove('open');
       document.body.style.overflow = '';
     }
 
-    // HIDE FLOAT BUTTON WHEN NEAR BOOKING
-    const floatBtn = document.getElementById('float-book');
-    const bookSection = document.getElementById('book');
-    const floatObserver = new IntersectionObserver(entries => {
-      floatBtn.style.opacity = entries[0].isIntersecting ? '0' : '1';
-      floatBtn.style.pointerEvents = entries[0].isIntersecting ? 'none' : 'auto';
-    }, { threshold: 0.3 });
-    if (bookSection) floatObserver.observe(bookSection);
+    var floatBtn = document.getElementById('float-book');
+    var hideFloat = { hero: true, book: false, footer: false };
+    function syncFloat() {
+      var show = !hideFloat.hero && !hideFloat.book && !hideFloat.footer;
+      floatBtn.classList.toggle('is-shown', show);
+      document.body.classList.toggle('bar-open', show);
+    }
+    function watchFloat(id, key, threshold) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      new IntersectionObserver(function (entries) {
+        hideFloat[key] = entries[0].isIntersecting;
+        syncFloat();
+      }, { threshold: threshold }).observe(el);
+    }
+    watchFloat('hero', 'hero', 0);
+    watchFloat('book', 'book', 0.2);
+    new IntersectionObserver(function (entries) {
+      hideFloat.footer = entries[0].isIntersecting;
+      syncFloat();
+    }, { threshold: 0.15 }).observe(document.querySelector('footer'));
   </script>
 
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
