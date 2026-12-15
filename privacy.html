@@ -3,6 +3,57 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8WNSGXYSB"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-J8WNSGXYSB');
+  </script>
+  <script>
+    document.addEventListener('click', function (event) {
+      var link = event.target.closest ? event.target.closest('a') : null;
+      if (!link || typeof gtag !== 'function') return;
+      var href = link.getAttribute('href') || '';
+      var name = href.indexOf('evolvebeautylounge.glossgenius.com') !== -1
+        ? 'book_click'
+        : href.indexOf('tel:') === 0 ? 'phone_click' : '';
+      if (!name) return;
+      gtag('event', name, { section: clickSection(link) });
+    });
+
+    function clickSection(anchor) {
+      if (anchor.closest('#mobile-menu')) return 'mobile-menu';
+      var region = anchor.closest('section, nav, footer');
+      var place = '';
+      if (region) {
+        if (region.id) place = region.id;
+        else if (region.tagName === 'NAV') place = 'nav';
+        else if (region.tagName === 'FOOTER') place = 'footer';
+      }
+      var headings = (region || document.body).querySelectorAll('h1, h2, h3');
+      var heading = '';
+      for (var i = 0; i < headings.length; i++) {
+        if (anchor.compareDocumentPosition(headings[i]) & Node.DOCUMENT_POSITION_PRECEDING) {
+          heading = cleanText(headings[i]);
+        }
+      }
+      if (place && heading) return place + ' - ' + heading;
+      return heading || place || cleanText(anchor.textContent) || 'page';
+    }
+
+    function cleanText(value) {
+      if (value && value.cloneNode) {
+        var clone = value.cloneNode(true);
+        var breaks = clone.querySelectorAll('br');
+        for (var i = 0; i < breaks.length; i++) breaks[i].replaceWith(' ');
+        value = clone.textContent;
+      }
+      return (value || '').replace(/\s+/g, ' ').trim();
+    }
+  </script>
   <link rel="icon" type="image/png" href="assets/logo.png" />
   <link rel="apple-touch-icon" href="assets/logo.png" />
   <title>Privacy Policy — Evolve Beauty Lounge</title>
@@ -31,6 +82,7 @@
       <div>
         <h2 class="text-2xl font-semibold text-[#346987] mb-3">Third-Party Services</h2>
         <p>We use GlossGenius for appointment booking. Please review <a href="https://glossgenius.com/legal/privacy" target="_blank" rel="noopener noreferrer" class="text-[#f1c279]">GlossGenius's privacy policy</a> for information on how they handle your data.</p>
+        <p>This site uses Google Analytics to understand site traffic.</p>
       </div>
       <div>
         <h2 class="text-2xl font-semibold text-[#346987] mb-3">Cookies</h2>
