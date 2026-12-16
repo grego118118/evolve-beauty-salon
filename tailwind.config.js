@@ -1,5 +1,5 @@
 module.exports = {
-  content: ['./index.html', './privacy.html', './terms.html'],
+  content: ['./index.html', './privacy.html', './terms.html', './hair/index.html', './infrared-sauna/index.html'],
   theme: {
     extend: {
       colors: {
