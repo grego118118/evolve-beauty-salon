@@ -12,48 +12,7 @@
 
     gtag('config', 'G-J8WNSGXYSB');
   </script>
-  <script>
-    document.addEventListener('click', function (event) {
-      var link = event.target.closest ? event.target.closest('a') : null;
-      if (!link || typeof gtag !== 'function') return;
-      var href = link.getAttribute('href') || '';
-      var name = href.indexOf('evolvebeautylounge.glossgenius.com') !== -1
-        ? 'book_click'
-        : href.indexOf('tel:') === 0 ? 'phone_click' : '';
-      if (!name) return;
-      gtag('event', name, { section: clickSection(link) });
-    });
-
-    function clickSection(anchor) {
-      if (anchor.closest('#mobile-menu')) return 'mobile-menu';
-      var region = anchor.closest('section, nav, footer');
-      var place = '';
-      if (region) {
-        if (region.id) place = region.id;
-        else if (region.tagName === 'NAV') place = 'nav';
-        else if (region.tagName === 'FOOTER') place = 'footer';
-      }
-      var headings = (region || document.body).querySelectorAll('h1, h2, h3');
-      var heading = '';
-      for (var i = 0; i < headings.length; i++) {
-        if (anchor.compareDocumentPosition(headings[i]) & Node.DOCUMENT_POSITION_PRECEDING) {
-          heading = cleanText(headings[i]);
-        }
-      }
-      if (place && heading) return place + ' - ' + heading;
-      return heading || place || cleanText(anchor.textContent) || 'page';
-    }
-
-    function cleanText(value) {
-      if (value && value.cloneNode) {
-        var clone = value.cloneNode(true);
-        var breaks = clone.querySelectorAll('br');
-        for (var i = 0; i < breaks.length; i++) breaks[i].replaceWith(' ');
-        value = clone.textContent;
-      }
-      return (value || '').replace(/\s+/g, ' ').trim();
-    }
-  </script>
+  <script defer src="/assets/site.js"></script>
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
   <title>Evolve Beauty Lounge | Organic Hair Salon in Hadley, MA</title>
@@ -82,6 +41,7 @@
   {
     "@context": "https://schema.org",
     "@type": "HairSalon",
+    "@id": "https://evolvebeautylounge.co/#salon",
     "name": "Evolve Beauty Lounge",
     "image": "https://evolvebeautylounge.co/assets/IMG_4057.webp",
     "url": "https://evolvebeautylounge.co/",
@@ -132,23 +92,22 @@
     <img id="lightbox-img" src="" alt="" />
   </div>
 
-  <!-- FLOATING BOOK BUTTON (mobile, after the hero) -->
-  <a href="#book" id="float-book">Book Now</a>
-
   <!-- NAV -->
   <nav class="site-nav">
     <div class="max-w-6xl mx-auto px-6 h-full flex items-center justify-between gap-4">
       <a href="#hero" class="logo-badge" aria-label="Evolve Beauty Lounge, home">
         <img src="assets/logo-mark.webp" alt="Evolve Beauty Lounge" width="640" height="396" />
       </a>
-      <div class="hidden md:flex items-center gap-8">
+      <div class="nav-desktop">
         <a href="tel:+14133870110" class="nav-link">(413) 387-0110</a>
         <a href="#services" class="nav-link">Services</a>
+        <a href="/hair" class="nav-link">Hair</a>
+        <a href="/infrared-sauna" class="nav-link">Sauna</a>
         <a href="#about" class="nav-link">About</a>
         <a href="#gallery" class="nav-link">Gallery</a>
-        <a href="#book" class="btn">Book Now</a>
+        <a href="https://evolvebeautylounge.glossgenius.com/" class="btn" data-book-location="nav" target="_blank" rel="noopener noreferrer">Book Now</a>
       </div>
-      <div class="md:hidden flex items-center">
+      <div class="nav-toggle">
         <button id="menu-btn" class="text-goldon p-2 min-w-[44px] min-h-[44px] flex items-center justify-center" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
           <svg id="icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/></svg>
           <svg id="icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
@@ -156,12 +115,14 @@
       </div>
     </div>
 
-    <div id="mobile-menu" class="hidden md:hidden bg-navy border-t border-gold/30">
+    <div id="mobile-menu" class="hidden bg-navy border-t border-gold/30">
       <div class="flex flex-col px-6 py-2">
         <a href="#services" class="mobile-link">Services</a>
+        <a href="/hair" class="mobile-link">Hair</a>
+        <a href="/infrared-sauna" class="mobile-link">Sauna</a>
         <a href="#about" class="mobile-link">About</a>
         <a href="#gallery" class="mobile-link">Gallery</a>
-        <a href="#book" class="mobile-link">Book Now</a>
+        <a href="https://evolvebeautylounge.glossgenius.com/" class="mobile-link" data-book-location="mobile-menu" target="_blank" rel="noopener noreferrer">Book Now</a>
         <a href="tel:+14133870110" class="mobile-link">(413) 387-0110</a>
       </div>
     </div>
@@ -204,7 +165,7 @@
           Clean, organic haircare, infrared sauna, and red light therapy in a serene sanctuary. Premium results without compromise.
         </p>
         <div class="hero-actions">
-          <a href="#book" class="btn">Book an Appointment</a>
+          <a href="https://evolvebeautylounge.glossgenius.com/" class="btn" data-book-location="hero" target="_blank" rel="noopener noreferrer">Book an Appointment</a>
           <a href="#services" class="btn btn-outline">Our Services</a>
         </div>
         <a href="tel:+14133870110" class="hero-phone">(413) 387-0110</a>
@@ -232,8 +193,9 @@
           <div>
             <h3>Cuts &amp; Styling</h3>
             <p class="body-copy">Precision cuts tailored to your face shape, lifestyle, and vision — from lived-in layers to clean, structured styles, finished with organic products.</p>
+            <p class="mt-3"><a class="text-link" href="/hair">Hair services in Hadley, MA</a></p>
           </div>
-          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Click to Book ✦</a>
+          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn" data-book-location="services-cuts">Click to Book ✦</a>
         </div>
         <ul class="menu">
           <li>
@@ -258,8 +220,9 @@
           <div>
             <h3>Color</h3>
             <p class="body-copy">Balayage, highlights, full color, toning, and glosses — all done with organic, clean products for results you can feel good about.</p>
+            <p class="mt-3"><a class="text-link" href="/hair">See cuts, color, and extensions</a></p>
           </div>
-          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Click to Book ✦</a>
+          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn" data-book-location="services-color">Click to Book ✦</a>
         </div>
         <ul class="menu">
           <li><div class="menu-line"><span class="menu-name">Color Glaze</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$65</span></span></div></li>
@@ -281,9 +244,10 @@
         <div class="menu-head">
           <div>
             <h3>Sauna &amp; Red Light Therapy</h3>
-            <p class="body-copy">Private Sunlighten mPulse infrared sauna with red light included — or add red light therapy as a standalone treatment during your hair service. Detox, heal, and restore.</p>
+            <p class="body-copy">Private Sunlighten mPulse infrared sauna with red light included — or add red light therapy during your hair service.</p>
+            <p class="mt-3"><a class="text-link" href="/infrared-sauna">Infrared sauna in Hadley, MA</a></p>
           </div>
-          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Click to Book ✦</a>
+          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn" data-book-location="services-wellness">Click to Book ✦</a>
         </div>
         <ul class="menu">
           <li><div class="menu-line"><span class="menu-name">Sauna (red light included)</span><span class="menu-leader" aria-hidden="true"></span><span class="menu-price"><span class="menu-from">Starting at</span><span class="menu-amt">$35</span></span></div></li>
@@ -316,8 +280,8 @@
           <p class="body-copy mb-8">
             From a precision cut to a full color transformation, each appointment is an intentional, personalized experience delivered with the finest organic products available.
           </p>
-          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Book Hair Online ✦</a>
-          <p class="body-copy mt-3">Book hair appointments online through GlossGenius</p>
+          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn" data-book-location="hair">Book Hair Online ✦</a>
+          <p class="body-copy mt-3"><a class="text-link" href="/hair">Hair services in Hadley, MA</a></p>
         </div>
         <div class="fade-in">
           <img src="assets/1.jpg" alt="Balayage waves" width="686" height="895" loading="lazy" decoding="async" class="w-full h-80 md:h-[560px] object-contain bg-offwhite" />
@@ -399,7 +363,7 @@
         <p class="body-on-navy mb-8">
           From precision cuts to full color transformations, every service is delivered with intention in a serene, welcoming space designed for you to unwind and evolve.
         </p>
-        <a href="#book" class="btn">Book a Visit</a>
+        <a href="https://evolvebeautylounge.glossgenius.com/" class="btn" data-book-location="about" target="_blank" rel="noopener noreferrer">Book a Visit</a>
       </div>
     </div>
   </section>
@@ -411,21 +375,24 @@
         <span class="block w-12 h-px bg-gold mb-6"></span>
         <p class="label label-dark mb-3">Private Infrared Sauna</p>
         <h2 class="font-serif text-5xl text-white mb-6 leading-tight">
-          Heat. Light.<br /><em class="italic">Transformation.</em>
+          Heat. Light.<br /><em class="italic">A private session.</em>
         </h2>
         <p class="body-on-navy mb-5">
-          Our private Sunlighten mPulse infrared sauna is one of the most advanced wellness tools available. Unlike traditional saunas, the mPulse delivers a precise blend of near, mid, and far infrared wavelengths — each targeting different layers of the body for maximum benefit. Red light therapy is included with every sauna session.
+          Our private Sunlighten mPulse infrared sauna uses a blend of near, mid, and far infrared wavelengths. Red light therapy is included with every sauna session.
         </p>
         <p class="body-on-navy mb-5">
-          Prefer to stay in the chair? Red light therapy is also offered as a standalone add-on during your hair service — so you can glow from the inside out while you get your hair done.
+          Prefer to stay in the chair? Red light therapy is also offered as an add-on during your hair service.
         </p>
         <ul class="space-y-3 mb-8">
-          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Detox &amp; deep cleanse at the cellular level</li>
-          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Red light therapy for skin, collagen &amp; recovery</li>
-          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Stress relief &amp; full-body relaxation</li>
-          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Private, serene session — just for you</li>
+          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Private Sunlighten mPulse session</li>
+          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Red light included with every sauna session</li>
+          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Red light add-on available during a hair service</li>
+          <li class="flex items-start gap-3 body-on-navy"><span class="text-goldon" aria-hidden="true">✦</span> Private session, sanitized between each use</li>
         </ul>
-        <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Book a Session</a>
+        <div class="hero-actions">
+          <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn" data-book-location="sauna">Book a Session</a>
+          <a href="/infrared-sauna" class="btn btn-outline">Sauna in Hadley, MA</a>
+        </div>
       </div>
       <div class="fade-in grid grid-cols-1 sm:grid-cols-2 gap-3">
         <img src="assets/unnamed.webp" alt="Sunlighten mPulse red light sauna" width="1600" height="2133" loading="lazy" decoding="async" class="w-full aspect-[3/4] object-cover" />
@@ -455,7 +422,7 @@
         <p class="body-copy mb-8">
           Every service Sarah delivers is done with intention, care, and the finest products available — because you deserve nothing less.
         </p>
-        <a href="#book" class="btn">Book with Me</a>
+        <a href="https://evolvebeautylounge.glossgenius.com/" class="btn" data-book-location="owner" target="_blank" rel="noopener noreferrer">Book with Me</a>
       </div>
     </div>
   </section>
@@ -536,7 +503,7 @@
         </details>
         <details class="group border border-gold/30 bg-navymd">
           <summary>Why do you use organic products? <span class="group-open:rotate-45 transition-transform duration-200" aria-hidden="true">+</span></summary>
-          <p class="body-on-navy">We believe what goes on your hair and skin matters. Our products — including Innersense Organic Haircare, Cult+King, and Starling — are free of harsh chemicals, sulfates, and parabens. You get beautiful results without compromising your health.</p>
+          <p class="body-on-navy">We believe what goes on your hair and skin matters. Our products — including Innersense Organic Haircare, Cult+King, and Starling — are free of harsh chemicals, sulfates, and parabens.</p>
         </details>
       </div>
     </div>
@@ -613,7 +580,7 @@
       <div class="fade-in bg-navymd border border-gold/30 p-8 md:p-10">
         <p class="font-serif text-3xl text-white mb-2">Hair, Sauna &amp; Red Light</p>
         <p class="label label-dark mb-6">Book online through GlossGenius</p>
-        <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn">Book Online ✦</a>
+        <a href="https://evolvebeautylounge.glossgenius.com/" target="_blank" rel="noopener noreferrer" class="btn" data-book-location="booking">Book Online ✦</a>
       </div>
     </div>
   </section>
@@ -630,9 +597,11 @@
         <p class="footer-label">Navigate</p>
         <ul class="footer-links">
           <li><a href="#services">Services</a></li>
+          <li><a href="/hair">Hair</a></li>
+          <li><a href="/infrared-sauna">Sauna</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#gallery">Gallery</a></li>
-          <li><a href="#book">Book Now</a></li>
+          <li><a href="https://evolvebeautylounge.glossgenius.com/" data-book-location="footer" target="_blank" rel="noopener noreferrer">Book Now</a></li>
         </ul>
       </div>
       <div>
@@ -670,81 +639,7 @@
     </div>
   </footer>
 
-  <script>
-    function hideLoader() {
-      var loader = document.getElementById('loader');
-      if (loader) loader.classList.add('hide');
-    }
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', function () { setTimeout(hideLoader, 200); });
-    } else {
-      setTimeout(hideLoader, 200);
-    }
-
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.1 });
-    document.querySelectorAll('.fade-in').forEach(function (el) { observer.observe(el); });
-
-    var btn = document.getElementById('menu-btn');
-    var menu = document.getElementById('mobile-menu');
-    var iconOpen = document.getElementById('icon-open');
-    var iconClose = document.getElementById('icon-close');
-    function setMenu(open) {
-      menu.classList.toggle('hidden', !open);
-      iconOpen.classList.toggle('hidden', open);
-      iconClose.classList.toggle('hidden', !open);
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    }
-    btn.addEventListener('click', function () {
-      setMenu(menu.classList.contains('hidden'));
-    });
-    document.querySelectorAll('.mobile-link').forEach(function (link) {
-      link.addEventListener('click', function () { setMenu(false); });
-    });
-
-    var lightbox = document.getElementById('lightbox');
-    var lightboxImg = document.getElementById('lightbox-img');
-    var lightboxClose = document.getElementById('lightbox-close');
-    document.querySelectorAll('.gallery-img').forEach(function (div) {
-      div.addEventListener('click', function () {
-        var img = div.querySelector('img');
-        lightboxImg.src = img.currentSrc || img.src;
-        lightboxImg.alt = img.alt;
-        lightbox.classList.add('open');
-        document.body.style.overflow = 'hidden';
-      });
-    });
-    lightboxClose.addEventListener('click', closeLightbox);
-    lightbox.addEventListener('click', function (e) { if (e.target === lightbox) closeLightbox(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLightbox(); });
-    function closeLightbox() {
-      lightbox.classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    var floatBtn = document.getElementById('float-book');
-    var hideFloat = { hero: true, book: false, footer: false };
-    function syncFloat() {
-      var show = !hideFloat.hero && !hideFloat.book && !hideFloat.footer;
-      floatBtn.classList.toggle('is-shown', show);
-      document.body.classList.toggle('bar-open', show);
-    }
-    function watchFloat(id, key, threshold) {
-      var el = document.getElementById(id);
-      if (!el) return;
-      new IntersectionObserver(function (entries) {
-        hideFloat[key] = entries[0].isIntersecting;
-        syncFloat();
-      }, { threshold: threshold }).observe(el);
-    }
-    watchFloat('hero', 'hero', 0);
-    watchFloat('book', 'book', 0.2);
-    new IntersectionObserver(function (entries) {
-      hideFloat.footer = entries[0].isIntersecting;
-      syncFloat();
-    }, { threshold: 0.15 }).observe(document.querySelector('footer'));
-  </script>
+  <a href="https://evolvebeautylounge.glossgenius.com/" id="float-book" data-book-location="sticky" target="_blank" rel="noopener noreferrer">Book now</a>
 
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>

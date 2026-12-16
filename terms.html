@@ -12,48 +12,7 @@
 
     gtag('config', 'G-J8WNSGXYSB');
   </script>
-  <script>
-    document.addEventListener('click', function (event) {
-      var link = event.target.closest ? event.target.closest('a') : null;
-      if (!link || typeof gtag !== 'function') return;
-      var href = link.getAttribute('href') || '';
-      var name = href.indexOf('evolvebeautylounge.glossgenius.com') !== -1
-        ? 'book_click'
-        : href.indexOf('tel:') === 0 ? 'phone_click' : '';
-      if (!name) return;
-      gtag('event', name, { section: clickSection(link) });
-    });
-
-    function clickSection(anchor) {
-      if (anchor.closest('#mobile-menu')) return 'mobile-menu';
-      var region = anchor.closest('section, nav, footer');
-      var place = '';
-      if (region) {
-        if (region.id) place = region.id;
-        else if (region.tagName === 'NAV') place = 'nav';
-        else if (region.tagName === 'FOOTER') place = 'footer';
-      }
-      var headings = (region || document.body).querySelectorAll('h1, h2, h3');
-      var heading = '';
-      for (var i = 0; i < headings.length; i++) {
-        if (anchor.compareDocumentPosition(headings[i]) & Node.DOCUMENT_POSITION_PRECEDING) {
-          heading = cleanText(headings[i]);
-        }
-      }
-      if (place && heading) return place + ' - ' + heading;
-      return heading || place || cleanText(anchor.textContent) || 'page';
-    }
-
-    function cleanText(value) {
-      if (value && value.cloneNode) {
-        var clone = value.cloneNode(true);
-        var breaks = clone.querySelectorAll('br');
-        for (var i = 0; i < breaks.length; i++) breaks[i].replaceWith(' ');
-        value = clone.textContent;
-      }
-      return (value || '').replace(/\s+/g, ' ').trim();
-    }
-  </script>
+  <script defer src="/assets/site.js"></script>
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="apple-touch-icon" href="assets/favicon.png" />
   <title>Terms of Service — Evolve Beauty Lounge</title>
@@ -98,6 +57,7 @@
   <footer class="subfoot tracking-wide">
     &copy; 2026 Evolve Beauty Lounge. All rights reserved.
   </footer>
+  <a href="https://evolvebeautylounge.glossgenius.com/" id="float-book" data-book-location="sticky" target="_blank" rel="noopener noreferrer">Book now</a>
   <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
   <script defer src="/_vercel/insights/script.js"></script>
 </body>
