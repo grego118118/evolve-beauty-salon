@@ -438,6 +438,9 @@ a:focus-visible, button:focus-visible {
   text-align: center;
   padding: 1.25rem 1rem;
 }
+.subfoot p + p { margin-top: 0.35rem; }
+.subfoot a { color: #fff8ef; }
+.subfoot a:hover { color: #fff4dc; }
 
 #loader {
   position: fixed; inset: 0; z-index: 9999;
