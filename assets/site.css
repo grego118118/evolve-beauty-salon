@@ -365,9 +365,18 @@ a:focus-visible, button:focus-visible {
 .faq details p { padding: 0 1.25rem 1.1rem; }
 
 .find-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem; }
+.review-actions { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 0.75rem; }
+.review-actions .btn { white-space: nowrap; }
 .map-frame { width: 100%; height: 384px; border: 0; display: block; }
 @media (max-width: 640px) {
   .find-actions .btn { width: 100%; }
+  .review-actions .btn {
+    width: 100%;
+    min-height: 64px;
+    white-space: normal;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
 }
 
 .site-footer { background: #346987; border-top: 1px solid rgba(241, 194, 121, 0.28); }
